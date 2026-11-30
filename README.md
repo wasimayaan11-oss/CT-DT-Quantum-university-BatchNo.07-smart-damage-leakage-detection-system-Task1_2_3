@@ -3,4 +3,4 @@ Task 1 : https://github.com/wasimayaan11-oss/CT-DT-Quantum-university-BatchNo.07
 
 Task 2 : https://sites.google.com/view/pipelineguardmobileappuishowca/full-page-embed
 
-Task 3 :
+Task 3 : https://github.com/wasimayaan11-oss/CT-DT-Quantum-university-BatchNo.07-smart-damage-leakage-detection-system-Task1_2_3/blob/main/CUSTOMER%20JOURNEY%20MAP%201.pdf
